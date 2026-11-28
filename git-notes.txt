@@ -1,0 +1,7 @@
+Git Learning Notes
+
+1. Git is a version control system.
+2. GitHub is an online platform for Git repositories.
+3. Repository stores project files and history.
+4. Commit records changes.
+5. Branch allows separate development work.
